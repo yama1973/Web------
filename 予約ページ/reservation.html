@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ご予約｜森のキッチン</title>
+  </head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+  <body>
+    <a href="index.html">
+      <img src="images/logo.png" alt="森のキッチン ロゴ" />
+    </a>
+
+    <h1>ご予約</h1>
+
+    <h2>営業時間のご案内</h2>
+
+    <table border="1">
+      <tr>
+        <th>曜日</th>
+        <th>ランチタイム</th>
+        <th>ディナータイム</th>
+        <th>備考</th>
+      </tr>
+      <tr>
+        <td>月曜日</td>
+        <td>11:00 〜 14:30</td>
+        <td>17:30 〜 21:00</td>
+        <td>－</td>
+      </tr>
+      <tr>
+        <td>火曜日</td>
+        <td>11:00 〜 14:30</td>
+        <td>17:30 〜 21:00</td>
+        <td>－</td>
+      </tr>
+      <tr>
+        <td>水曜日</td>
+        <td colspan="2">定休日</td>
+        <td>－</td>
+      </tr>
+      <tr>
+        <td>木曜日</td>
+        <td>11:00 〜 14:30</td>
+        <td>17:30 〜 21:00</td>
+        <td>－</td>
+      </tr>
+      <tr>
+        <td>金曜日</td>
+        <td>11:00 〜 14:30</td>
+        <td>17:30 〜 22:00</td>
+        <td>金曜日は夜遅めまで営業</td>
+      </tr>
+      <tr>
+        <td>土曜日</td>
+        <td>10:00 〜 15:00</td>
+        <td>17:30 〜 22:00</td>
+        <td rowspan="2">土日はモーニング営業あり（10:00 開店）</td>
+      </tr>
+      <tr>
+        <td>日曜日</td>
+        <td>10:00 〜 15:00</td>
+        <td>17:30 〜 21:00</td>
+      </tr>
+    </table>
+    
+    <p>
+      森のキッチンへのご予約は、このページの下部にあるフォームからお受けしています。
+      ご来店の3日前までにご予約をお願いいたします。
+    </p>
+
+    <p><a href="index.html">トップページに戻る</a></p>
+
+    <h2>ご予約フォーム</h2>
+
+    <form action="/reservation" method="get">
+      <p>
+        <label for="date">ご予約希望日</label><br />
+        <input type="date" id="date" name="date" />
+      </p>
+
+      <p>
+        <label for="guests">ご人数</label><br />
+        <input
+          type="number"
+          id="guests"
+          name="guests"
+          min="1"
+          max="10"
+          placeholder="2"
+        />名
+      </p>
+
+      <p>ご利用時間帯</p>
+      <p>
+        <input type="radio" id="time-lunch" name="time" value="lunch" checked />
+        <label for="time-lunch">ランチタイム（11:00〜14:30）</label><br />
+
+        <input type="radio" id="time-dinner" name="time" value="dinner" />
+        <label for="time-dinner">ディナータイム（17:30〜21:00）</label>
+      </p>
+
+      <p>アレルギー対応が必要な食材（複数選択可）</p>
+      <p>
+        <input type="checkbox" id="allergy-wheat" name="allergy" value="小麦" />
+        <label for="allergy-wheat">小麦</label>
+
+        <input
+          type="checkbox"
+          id="allergy-dairy"
+          name="allergy"
+          value="乳製品"
+        />
+        <label for="allergy-dairy">乳製品</label>
+
+        <input type="checkbox" id="allergy-egg" name="allergy" value="卵" />
+        <label for="allergy-egg">卵</label>
+
+        <input
+          type="checkbox"
+          id="allergy-nuts"
+          name="allergy"
+          value="ナッツ類"
+        />
+        <label for="allergy-nuts">ナッツ類</label>
+      </p>
+
+      <p>
+        <label for="course">ご希望のコース</label><br />
+        <select id="course" name="course">
+          <option value="undecided" selected>お決まりでない</option>
+          <option value="lunch-a">ランチ A コース（季節の野菜プレート）</option>
+          <option value="lunch-b">
+            ランチ B コース（自家製グラノーラボウル）
+          </option>
+          <option value="dinner">
+            ディナーコース（前菜・メイン・デザート）
+          </option>
+        </select>
+      </p>
+
+      <p>
+        <label for="message">ご要望・お問い合わせ</label><br />
+        <textarea
+          id="message"
+          name="message"
+          rows="5"
+          placeholder="誕生日のサプライズ希望、お子様連れ、など"
+        ></textarea>
+      </p>
+
+      <p>
+        <input type="submit" value="予約を送信する" />
+      </p>
+    </form>
+  </body>
+</html>

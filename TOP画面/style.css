@@ -1,0 +1,155 @@
+@charset "UTF-8";
+
+/* ----- 全体 ----- */
+body {
+  margin: 0;
+  color: #333;
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  background-color: #fdfcf7;
+}
+
+
+/* ----- header ----- */
+header {
+  background-color: #1b5e20;
+  color: #ffffff;
+  text-align: center;
+  padding: 64px 20px 56px 20px;
+  border-bottom: 6px solid #ffb300;
+}
+
+header img {
+  max-width: 280px;
+  height: auto;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 42px;
+  margin: 0;
+}
+
+
+/* ----- main ----- */
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+
+/* ----- section ----- */
+section {
+  padding: 56px 0;
+}
+
+
+/* ----- h2 ----- */
+h2 {
+  font-family: "Noto Serif JP", serif;
+  font-size: 26px;
+  color: #2e7d32;
+  text-align: center;
+
+  margin: 0 auto 24px auto;
+  padding-bottom: 12px;
+
+  border-bottom: 2px solid #2e7d32;
+  max-width: 360px;
+}
+
+
+/* ----- h3 ----- */
+h3 {
+  font-family: "Noto Serif JP", serif;
+  font-size: 20px;
+  color: #5d4037;
+  margin: 0 0 12px 0;
+}
+
+
+/* ----- p ----- */
+p {
+  margin: 0 0 16px 0;
+  text-align: justify;
+}
+
+
+/* ----- 料理画像 ----- */
+section img {
+  width: 100%;
+  max-width: 520px;
+  display: block;
+  margin: 0 auto 16px auto;
+  border-radius: 16px;
+}
+
+
+/* ----- nav ----- */
+nav {
+  background-color: #f5efde;
+  padding: 48px 24px;
+  border-top: 1px solid #e6e1ce;
+  border-bottom: 1px solid #e6e1ce;
+  margin: 8px 0;
+}
+
+nav h2 {
+  font-size: 22px;
+}
+
+
+/* ----- SNSアイコン ----- */
+section a img {
+  width: 56px;
+  height: 56px;
+  display: inline-block;
+  margin: 0 8px;
+  border-radius: 12px;
+}
+
+
+/* ----- footer ----- */
+footer {
+  background-color: #5d4037;
+  color: #ffffff;
+  padding: 56px 20px 40px 20px;
+  text-align: center;
+  border-top: 6px solid #ffb300;
+}
+
+footer h2 {
+  color: #ffffff;
+  border-bottom: 2px solid #ffe082;
+  max-width: 240px;
+}
+
+footer h3 {
+  color: #ffe082;
+}
+
+footer p {
+  color: #f5efde;
+}
+
+footer a {
+  color: #ffe082;
+  font-weight: 700;
+}
+
+ header .logo { 
+ width: 96px; 
+ height: auto; /* 縦横比を保ったまま縦サイズを自動調整 */
+ margin: 0 0 16px 0; 
+ } 
+
+  .catch { 
+ color: #ffe082; 
+ font-size: 17px; 
+ text-align: center; 
+ margin: 0; 
+ font-weight: 500; 
+ } 
